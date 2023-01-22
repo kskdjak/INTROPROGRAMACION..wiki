@@ -8,8 +8,6 @@ Estos componentes incluyen hardware, software, datos y personas. Los sistemas de
 
 ![CRM](https://conasa.grupocibernos.com/hs-fs/hubfs/Beneficios%20de%20un%20CRM%20para%20la%20gesti%C3%B3n%20de%20clientes.jpg?width=685&name=Beneficios%20de%20un%20CRM%20para%20la%20gesti%C3%B3n%20de%20clientes.jpg)
 
-[Para mayor información del tema clic aquí ](https://github.com/kskdjak/INTROPROGRAMACION./wiki/Sistemas-de-informaci%C3%B3n)
-
 * Sistemas de información de gestión de la cadena de suministro (SCM): Ayuda a las empresas a planificar, organizar y controlar el flujo de bienes y servicios desde los proveedores hasta los clientes, recolectando, almacenando y analizando información sobre los proveedores, inventarios, pedidos, entregas y demanda del cliente, con el objetivo de mejorar la eficiencia de la cadena de suministro y tomar decisiones informadas.
 
 ![SCM](https://blog.euncet.com/wp-content/uploads/2021/03/Ventajas-y-desventajas-de-la-cadena-de-suministros-y-logistica-560x416.png)
