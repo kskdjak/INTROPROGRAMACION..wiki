@@ -12,4 +12,4 @@ Estos componentes incluyen hardware, software, datos y personas. Los sistemas de
 
 ![SCM](https://blog.euncet.com/wp-content/uploads/2021/03/Ventajas-y-desventajas-de-la-cadena-de-suministros-y-logistica-560x416.png)
 
-
+[Para regresar a la pagina principal clic aquí.](https://github.com/kskdjak/INTROPROGRAMACION./wiki#sistemas-operativos-y-sistemas-de-informaci%C3%B3n)
