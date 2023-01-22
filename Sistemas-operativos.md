@@ -32,4 +32,5 @@ Al igual que Windows y macOS, Android proporciona una interfaz gráfica de usuar
 Algunas de las características y herramientas incluidas en Android incluyen la capacidad de manejar varias tareas al mismo tiempo, la compatibilidad con una amplia variedad de dispositivos de hardware y software, y la posibilidad de conectarse a redes y acceder a Internet. Además, Android cuenta con una gran cantidad de aplicaciones disponibles en la tienda de aplicaciones de Google Play, que ofrecen funcionalidades adicionales para los usuarios.
 
 ![Android](https://www.proandroid.com/wp-content/uploads/2014/10/Historia-de-Android-y-sus-versiones1.jpg)
+
 [Para regresar a la pagina principal clic aquí.](https://github.com/kskdjak/INTROPROGRAMACION./wiki#sistemas-operativos-y-sistemas-de-informaci%C3%B3n)
